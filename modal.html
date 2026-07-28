@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@400;700&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width">
+  <title>Frontend Mentor | Product list with cart</title>
+</head>
+<body>
+    
+
+
+<dialog class="modal" aria-label="confirm-order" open>
+  <div class="modal_info">
+    <img src="assets/images/success.svg" alt="" class="modal__logo">
+    <h1 class="modal__title">Order Confirmed</h1>
+    <p class="modal__text">We hope you enjoy your food!</p>
+  </div>
+  <div class="modal_tovar">
+
+  <div class="modal_item">
+  <div class="items">
+    <img class="items__img" src="assets/images/image-tiramisu-desktop.jpg" alt="">
+    <div class="items__text">
+    <h1 class="items__title">Classic Tiramisu</h1>
+    <div class="amount">
+    <p class="items__value">1x</p>
+    <p class="items__price">@ $5.50</p>
+    </div>
+    </div>
+  </div>
+  <p class="price">$5.50</p>
+  </div>
+
+  <div class="line"></div>
+
+    <div class="modal_item">
+  <div class="items">
+    <img class="items__img" src="assets/images/image-creme-brulee-desktop.jpg" alt="">
+    <div class="items__text">
+    <h1 class="items__title">Vanilla Bean Crème Brûlée</h1>
+    <div class="amount">
+    <p class="items__value">4x</p>
+    <p class="items__price">@ $7.00</p>
+    </div>
+    </div>
+    </div>
+  <p class="price">$28.00</p>
+</div>
+
+  <div class="line"></div>
+
+      <div class="modal_item">
+    <div class="items">
+    <img src="assets/images/image-panna-cotta-desktop.jpg" class="items__img" alt="">
+    <div class="items__text">
+    <h1 class="items__title">Vanilla Panna Cotta</h1>
+    <div class="amount">
+    <p class="items__value">2x</p>
+    <p class="items__price">@ $6.50</p>
+    </div>
+    </div>
+    </div>
+    <p class="price">$13.00</p>
+    </div>
+
+  <div class="line"></div>
+  
+  <div class="items__total">
+    <p class="items__total-text">Order Total</p>
+    <p class="items__total-price">$46.50</p>
+  </div>
+  </div>
+  <form method="dialog">
+  <button class="btn-submit"><a href="index.html">Start New Order</a></button>
+  </form>
+</dialog>
+</body>
+</html>
